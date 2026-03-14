@@ -1,0 +1,1 @@
+# hardware-store-franchise-registry
